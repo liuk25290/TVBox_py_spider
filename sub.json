@@ -12,6 +12,18 @@
   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/liuk25290/TVBox_py_spider/refs/heads/main/nangua1_spider.py"
 },
 {
+  "key":"凡客TV",
+  "name": "凡客TV",
+  "type":3,
+  "api": "https://gh-proxy.com/https://raw.githubusercontent.com/liuk25290/TVBox_py_spider/refs/heads/main/fktv.py"
+},
+{
+  "key":"爱电影",
+  "name": "爱电影",
+  "type":3,
+  "api": "https://gh-proxy.com/https://raw.githubusercontent.com/liuk25290/TVBox_py_spider/refs/heads/main/aidianying_spider.py"
+},
+{
   "key":"omofun动漫",
   "name": "omofun动漫",
   "type":3,
