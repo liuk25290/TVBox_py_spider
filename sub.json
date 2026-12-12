@@ -3,43 +3,43 @@
   "key":"剧踪影院",
   "name": "剧踪影院",
   "type":3,
-  "api": "https://gh-proxy.com/https://raw.githubusercontent.com/liuk25290/TVBox_py_spider/refs/heads/main/juzong_spider.py"
+  "api": "https://gh-proxy.com/https://raw.githubusercontent.com/liuk25290/TVBox_py_spider/refs/heads/main/py/juzong_spider.py"
 },
 {
   "key":"南瓜影视",
   "name": "南瓜影视",
   "type":3,
-  "api": "https://gh-proxy.com/https://raw.githubusercontent.com/liuk25290/TVBox_py_spider/refs/heads/main/nangua1_spider.py"
+  "api": "https://gh-proxy.com/https://raw.githubusercontent.com/liuk25290/TVBox_py_spider/refs/heads/main/py/nangua1_spider.py"
 },
 {
   "key":"凡客TV",
   "name": "凡客TV",
   "type":3,
-  "api": "https://gh-proxy.com/https://raw.githubusercontent.com/liuk25290/TVBox_py_spider/refs/heads/main/fktv.py"
+  "api": "https://gh-proxy.com/https://raw.githubusercontent.com/liuk25290/TVBox_py_spider/refs/heads/main/py/fktv.py"
 },
 {
   "key":"爱电影",
   "name": "爱电影",
   "type":3,
-  "api": "https://gh-proxy.com/https://raw.githubusercontent.com/liuk25290/TVBox_py_spider/refs/heads/main/aidianying_spider.py"
+  "api": "https://gh-proxy.com/https://raw.githubusercontent.com/liuk25290/TVBox_py_spider/refs/heads/main/py/aidianying_spider.py"
 },
 {
   "key":"omofun动漫",
   "name": "omofun动漫",
   "type":3,
-  "api": "https://gh-proxy.com/https://raw.githubusercontent.com/liuk25290/TVBox_py_spider/refs/heads/main/omofuns_t4.py"
+  "api": "https://gh-proxy.com/https://raw.githubusercontent.com/liuk25290/TVBox_py_spider/refs/heads/main/py/omofuns_t4.py"
 },
 {
   "key":"黄桃短剧",
   "name": "黄桃短剧",
   "type":3,
-  "api": "https://gh-proxy.com/https://raw.githubusercontent.com/liuk25290/TVBox_py_spider/refs/heads/main/huangtao_t4.py"
+  "api": "https://gh-proxy.com/https://raw.githubusercontent.com/liuk25290/TVBox_py_spider/refs/heads/main/py/18+/huangtao_t4.py"
 },
 {
   "key":"51AV",
   "name": "51AV",
   "type":3,
-  "api": "https://gh-proxy.com/https://raw.githubusercontent.com/liuk25290/TVBox_py_spider/refs/heads/main/spider_51av.py"
+  "api": "https://gh-proxy.com/https://raw.githubusercontent.com/liuk25290/TVBox_py_spider/refs/heads/main/py/18+/spider_51av.py"
 }
 ]
 }
